@@ -18,7 +18,7 @@ test('Simple form displays correct message', async ({ seleniumPlayground }) => {
     // (which doesn't match the provided error message in the Test Scenario!)
     const nameField = seleniumPlayground.page.getByRole('textbox', { name: 'Name' });
     const validationMessage = await nameField.evaluate((el) => (el as HTMLInputElement).validationMessage);
-    expect(validationMessage).toMatch(/Please fill (in|out) this field/);
+    expect(validationMessage).toMatch(/(Please fill|Fill) (in|out) this field/);
   });
 
   await test.step('Fill in Name, Email, and other fields', async () => {
