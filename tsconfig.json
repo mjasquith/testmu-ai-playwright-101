@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "module": "nodenext",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "moduleResolution": "nodenext",
+    "outDir": "./test-results",
+    "types": ["playwright", "node"],
+    "paths": {
+      "@fixtures/*": ["./lib/fixtures/*"],
+      "@remote/*": ["./lib/remote/*"],
+      "@helpers/*": ["./lib/helpers/*"]
+    }
+  },
+  "include": ["tests/**/*.ts", "playwright.config.ts", "lib/**/*.ts"],
+  "exclude": ["node_modules"]
+}
