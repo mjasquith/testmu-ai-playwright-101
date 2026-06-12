@@ -1,0 +1,209 @@
+{
+  "cookies": [
+    {
+      "name": "previous_url_testmu",
+      "value": "https://www.testmuai.com/selenium-playground/",
+      "domain": ".testmuai.com",
+      "path": "/",
+      "expires": 1815860726.149651,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "utm",
+      "value": "{\"utm_product\":\"N/A\",\"utm_product_latest\":\"N/A\",\"utm_source\":\"N/A\",\"utm_source_latest\":\"N/A\",\"utm_medium\":\"N/A\",\"utm_medium_latest\":\"N/A\",\"utm_term\":\"N/A\",\"utm_term_latest\":\"N/A\",\"utm_content\":\"N/A\",\"utm_content_latest\":\"N/A\",\"utm_campaign\":\"N/A\",\"utm_campaign_latest\":\"N/A\",\"utm_referrer\":\"N/A\",\"utm_referrer_latest\":\"N/A\",\"utm_experiment\":\"N/A\",\"utm_experiment_latest\":\"N/A\"}",
+      "domain": "www.testmuai.com",
+      "path": "/",
+      "expires": 1812836726,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "utm_base",
+      "value": "eyJ1dG1fcHJvZHVjdCI6Ik4vQSIsInV0bV9wcm9kdWN0X2xhdGVzdCI6Ik4vQSIsInV0bV9zb3VyY2UiOiJOL0EiLCJ1dG1fc291cmNlX2xhdGVzdCI6Ik4vQSIsInV0bV9tZWRpdW0iOiJOL0EiLCJ1dG1fbWVkaXVtX2xhdGVzdCI6Ik4vQSIsInV0bV90ZXJtIjoiTi9BIiwidXRtX3Rlcm1fbGF0ZXN0IjoiTi9BIiwidXRtX2NvbnRlbnQiOiJOL0EiLCJ1dG1fY29udGVudF9sYXRlc3QiOiJOL0EiLCJ1dG1fY2FtcGFpZ24iOiJOL0EiLCJ1dG1fY2FtcGFpZ25fbGF0ZXN0IjoiTi9BIiwidXRtX3JlZmVycmVyIjoiTi9BIiwidXRtX3JlZmVycmVyX2xhdGVzdCI6Ik4vQSIsInV0bV9leHBlcmltZW50IjoiTi9BIiwidXRtX2V4cGVyaW1lbnRfbGF0ZXN0IjoiTi9BIn0=",
+      "domain": "www.testmuai.com",
+      "path": "/",
+      "expires": 1812836726,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "2820ADB352A1683E2261BAC553C56941",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1814996726.725875,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1781300725764.589748590178038612",
+      "domain": ".testmuai.com",
+      "path": "/",
+      "expires": 1789076729,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ce.s",
+      "value": "lcw~1781300726224",
+      "domain": ".testmuai.com",
+      "path": "/",
+      "expires": 1812836726,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "bcookie",
+      "value": "\"v=2&648ef9f8-b6ff-4cb7-8b70-ac2bbf98bd97\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1812836727.338357,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "li_gc",
+      "value": "MTswOzE3ODEzMDA3Mjc7MjswMjFZ1tO6ZZ9aZHd+Vne0pfE9cEq41KHn49FvMF6rqhXNlw==",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1796852727.33857,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lidc",
+      "value": "\"b=OGST00:s=O:r=O:a=O:p=O:g=3909:u=1:x=1:i=1781300727:t=1781387127:v=2:sig=AQFZeYfduIVmhzExgZJRqrcscbjAQ_rj\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1781387127.33861,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "NfiEOf.LrQv7J2rNK0q7cCuGJIrfTi41PS7j4rIXcZE-1781300727.0157776-1.0.1.1-yowA3cT1JyHv8BDw29mgVDfATOUO69tEq3diTSKabWN4xGS5hVZWGVGJjBbveL_KwfGv_vy2h8ouTZ19AD_baY6hSW4depy6_fMBlaO88tAHeE_HNTBHIMYjUY7x0N1E",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1781302527.338639,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CookieConsent",
+      "value": "{stamp:%27zAraZ3NMDk0uZ5yz8RSY2zzcwNz30ihJfn5v67Gk3XDrSzgNeHlLEQ==%27%2Cnecessary:true%2Cpreferences:true%2Cstatistics:true%2Cmarketing:true%2Cmethod:%27explicit%27%2Cver:1%2Cutc:1781300729370%2Cregion:%27gb%27}",
+      "domain": "www.testmuai.com",
+      "path": "/",
+      "expires": 1812836729,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetsid",
+      "value": "05667fb066a811f1b076072d400e2d3a|kv3ogk|2|g6u|1|2354",
+      "domain": ".testmuai.com",
+      "path": "/",
+      "expires": 1781387129,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetvid",
+      "value": "0566a44066a811f199838ba2b4ebca62|scd6b9|1781300729400|1|1|bat.bing.com/p/insights/c/l",
+      "domain": ".testmuai.com",
+      "path": "/",
+      "expires": 1814996729,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.1041442208.1781300729",
+      "domain": ".testmuai.com",
+      "path": "/",
+      "expires": 1789076729,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1624064946.1781300729",
+      "domain": ".testmuai.com",
+      "path": "/",
+      "expires": 1815860729.441023,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_QK7VZQJBWC",
+      "value": "GS2.1.s1781300726$o1$g0$t1781300729$j60$l0$h0",
+      "domain": ".testmuai.com",
+      "path": "/",
+      "expires": 1815860729.449331,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "test_cookie",
+      "value": "CheckForPermission",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1781301629.871201,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.testmuai.com",
+      "localStorage": [
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1781300725742"
+        },
+        {
+          "name": "_uetvid_exp",
+          "value": "Wed, 07 Jul 2027 21:45:29 GMT"
+        },
+        {
+          "name": "_uetsid_exp",
+          "value": "Sat, 13 Jun 2026 21:45:29 GMT"
+        },
+        {
+          "name": "_uetvid",
+          "value": "0566a44066a811f199838ba2b4ebca62|scd6b9|1781300729400|1|1|bat.bing.com/p/insights/c/l"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gsid_dc\":{\"value\":{\"joinId\":\"duHztcxqE3yRLsEQbuw9voha2QuypVUPCA\",\"lastJoinedTimeMs\":1781300729404},\"expires\":1781301029404},\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1781300729408},\"expires\":1789076729408}}"
+        },
+        {
+          "name": "_uetsid",
+          "value": "05667fb066a811f1b076072d400e2d3a|kv3ogk|2|g6u|1|2354"
+        }
+      ]
+    }
+  ]
+}

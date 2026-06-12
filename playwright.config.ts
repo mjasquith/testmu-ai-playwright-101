@@ -12,7 +12,7 @@ import { defineConfig, devices } from '@playwright/test';
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
-  timeout: 120_000,
+  timeout: 60_000,
   testDir: './tests',
   /* Run tests in files in parallel */
   fullyParallel: true,
@@ -46,10 +46,16 @@ export default defineConfig({
 
     {
       name: 'lambdatest::Chrome@149.0::Windows 11',
+      use: {
+        storageState: '.auth/storageState.json',
+      }
     },
 
     {
       name: 'lambdatest::pw-webkit@26.0::macOS Sonoma',
+      use: {
+        storageState: '.auth/storageState.json',
+      }
     },
   ],
 
