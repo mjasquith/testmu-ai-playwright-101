@@ -17,6 +17,19 @@ export class SeleniumPlaygroundPage {
    * the page being stable and ready for interaction.
    */
   async awaitPageStability() {
-    await this.page.waitForResponse('https://auth.lambdatest.com/api/country-details');
+    try {
+      await this.page.waitForResponse('https://auth.lambdatest.com/api/country-details', { timeout: 5_000 });
+    } catch {
+      // Ignore timeout errors and assume the page has stabilized after 5s
+    }
+  }
+
+  async dismissCookieBannerIfPresent() {
+    const cookieHeader = this.page.getByRole('dialog', { name: 'This website uses cookies' });
+    if (await cookieHeader.isVisible({ timeout: 1_000 })) {
+      await this.page.getByRole('button', { name: 'Allow selection' }).click();
+      await this.page.context().storageState({ path: '../.auth/storageState.json' });
+      console.log('Cookie banner dismissed and storage state saved to ../.auth/storageState.json');
+    }
   }
 }

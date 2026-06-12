@@ -46,10 +46,16 @@ export default defineConfig({
 
     {
       name: 'lambdatest::Chrome@149.0::Windows 11',
+      use: {
+        storageState: '.auth/storageState.json',
+      }
     },
 
     {
       name: 'lambdatest::pw-webkit@26.0::macOS Sonoma',
+      use: {
+        storageState: '.auth/storageState.json',
+      }
     },
   ],
 
