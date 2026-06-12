@@ -11,13 +11,8 @@ test('Simple form displays correct message', async ({ seleniumPlayground }) => {
 
   const userMessageInput = seleniumPlayground.page.getByRole('textbox', { name: 'Please enter your message' });
 
-  await test.step('Wait for input fields to be reset after page load', async () => {
-    // Method: wait for a specific API call to return
-    // This is robust in the short term, but potentially brittle if the page implementation changes!
-    await seleniumPlayground.awaitPageStability();
-  });
-
   await test.step('Enter, submit, and verify display of message', async () => {
+    await seleniumPlayground.awaitPageStability();
     const message = 'Welcome to TestMU AI';
     await userMessageInput.fill(message);
 
