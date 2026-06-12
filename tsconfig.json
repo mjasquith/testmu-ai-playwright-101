@@ -15,7 +15,8 @@
     "types": ["playwright", "node"],
     "paths": {
       "@fixtures/*": ["./lib/fixtures/*"],
-      "@remote/*": ["./lib/remote/*"]
+      "@remote/*": ["./lib/remote/*"],
+      "@helpers/*": ["./lib/helpers/*"]
     }
   },
   "include": ["tests/**/*.ts", "playwright.config.ts", "lib/**/*.ts"],
